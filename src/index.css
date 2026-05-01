@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-body bg-zinc-950 text-zinc-100 transition-colors duration-300;
+  }
+
+  h1, h2, h3 {
+    @apply font-display tracking-wide;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand-500 hover:bg-brand-600 text-white px-5 py-2.5 rounded-lg font-semibold text-sm transition-all duration-200 active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent border border-zinc-700 hover:border-brand-500 hover:text-brand-400 text-zinc-300 px-5 py-2.5 rounded-lg font-semibold text-sm transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-zinc-900 rounded-xl overflow-hidden border border-zinc-800 hover:border-brand-500 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-brand-500/10;
+  }
+
+  .skeleton {
+    @apply bg-gradient-to-r from-zinc-800 via-zinc-700 to-zinc-800 bg-[length:700px_100%] animate-shimmer rounded;
+  }
+
+  .input {
+    @apply bg-zinc-900 border border-zinc-700 focus:border-brand-500 text-zinc-100 placeholder-zinc-500 rounded-lg px-4 py-2.5 text-sm outline-none transition-all duration-200 w-full;
+  }
+
+  .badge {
+    @apply text-xs font-semibold px-2 py-0.5 rounded-full;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { @apply bg-zinc-950; }
+::-webkit-scrollbar-thumb { @apply bg-zinc-700 rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-brand-500; }
